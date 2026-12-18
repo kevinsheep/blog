@@ -1,6 +1,6 @@
 ---
 title: 狗狗加速.com
-updateTime: 2026/03/13
+# updateTime: 2026/03/13
 banner: /assets/banner/dogvpn.jpg
 link: https://www.dginv.click/#/register?code=EnIKUIiT
 tags: VPN|科学上网|代理
