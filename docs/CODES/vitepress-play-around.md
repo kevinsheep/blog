@@ -1,6 +1,6 @@
 ---
 title: VitePress 深度折腾
-#updateTime: '2023/01/31'
+updateTime: '2023/01/31'
 ---
 
 ## 前言及介绍
@@ -49,11 +49,6 @@ title: VitePress 深度折腾
 除了栏目划分外，博客还需要Tags来突出读者可能关心的内容，并进一步归类。
 
 参见 [给VitePress博文加上标签](/CODES/vitepress-with-tags.html)
-
-## Banner 组件
-博客内容带图片推荐，自定义广告位，包括样式、位置、内容，还要清爽、美观、不扰民……
-
-参见 [VitePress Banner组件](/CODES/vitepress-banner.html)
 
 ## 折叠边栏组件
 手动展开和折叠左侧导航栏的交互方案。
