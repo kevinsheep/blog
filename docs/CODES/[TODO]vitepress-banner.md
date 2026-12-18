@@ -1,6 +1,6 @@
 ---
 title: VitePress Banner组件
-updateTime: 2023/06/02
+# updateTime: 2023/06/02
 tags: 前端|Banner|广告
 ---
 
