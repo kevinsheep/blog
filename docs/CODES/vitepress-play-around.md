@@ -50,11 +50,6 @@ updateTime: '2023/01/31'
 
 参见 [给VitePress博文加上标签](/CODES/vitepress-with-tags.html)
 
-## Banner 组件
-博客内容带图片推荐，自定义广告位，包括样式、位置、内容，还要清爽、美观、不扰民……
-
-参见 [VitePress Banner组件](/CODES/vitepress-banner.html)
-
 ## 折叠边栏组件
 手动展开和折叠左侧导航栏的交互方案。
 
